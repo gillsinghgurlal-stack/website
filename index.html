@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SS Computers</title>
+
+<style>
+:root{
+  --primary:#2a5298;
+  --secondary:#1e3c72;
+  --accent:#ff7a18;
+  --bg:#f4f6f9;
+}
+
+body{
+  margin:0;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:var(--bg);
+}
+
+header{
+  background:linear-gradient(90deg,var(--secondary),var(--primary));
+  color:#fff;
+  padding:20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+header img{
+  height:60px;
+}
+
+header h1{
+  font-size:32px;
+  margin:0;
+}
+
+.hero{
+  background:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c') center/cover;
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h2{
+  font-size:40px;
+}
+
+.hero p{
+  font-size:18px;
+}
+
+.container{
+  width:95%;
+  max-width:1100px;
+  margin:auto;
+  padding:15px;
+}
+
+.card{
+  background:#fff;
+  padding:20px;
+  border-radius:16px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.1);
+  margin-bottom:20px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+h2{
+  color:var(--primary);
+  font-size:26px;
+}
+
+ul{
+  line-height:1.8;
+  font-size:18px;
+}
+
+.service-icons{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:15px;
+  text-align:center;
+}
+
+.service-icons div{
+  padding:15px;
+  background:#eef2ff;
+  border-radius:10px;
+  font-size:16px;
+}
+
+.service-icons img{
+  height:40px;
+  margin-bottom:10px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+th,td{padding:10px;border:1px solid #ddd;text-align:center}
+th{background:var(--primary);color:white}
+
+a{
+  display:block;
+  margin:6px 0;
+  color:var(--secondary);
+  font-size:18px;
+  text-decoration:none;
+}
+
+a:hover{color:var(--accent)}
+
+form input,form select,form textarea{
+  width:100%;
+  padding:10px;
+  margin:6px 0 12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+.inline{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+form button{
+  background:var(--accent);
+  color:white;
+  padding:10px 15px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+footer{
+  background:var(--secondary);
+  color:white;
+  text-align:center;
+  padding:15px;
+  margin-top:20px;
+}
+
+@media(max-width:600px){
+  header{flex-direction:column}
+  .hero h2{font-size:28px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="logo">
+  <h1>SS COMPUTERS</h1>
+</header>
+
+<section class="hero">
+  <h2>Your One-Stop Digital Service Center</h2>
+  <p>Printing | Online Forms | Passport | PAN | Courier Services</p>
+</section>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Our Services</h2>
+    <div class="service-icons">
+      <div><img src="https://cdn-icons-png.flaticon.com/512/2920/2920277.png"><br>Printing</div>
+      <div><img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"><br>Online Forms</div>
+      <div><img src="https://cdn-icons-png.flaticon.com/512/747/747310.png"><br>Passport</div>
+      <div><img src="https://cdn-icons-png.flaticon.com/512/747/747376.png"><br>PAN Card</div>
+      <div><img src="https://cdn-icons-png.flaticon.com/512/684/684908.png"><br>Courier</div>
+    </div>
+  </div>
+
+
+
+  <div class="card">
+    <h2>Quick Links</h2>
+    <a href="https://myaadhaar.uidai.gov.in/genricDownloadAadhaar/en" target="_blank">Aadhaar Download</a>
+    <a href="https://unifiedportal-mem.epfindia.gov.in/memberinterface/" target="_blank">PF Apply</a>
+    <a href="https://services1.passportindia.gov.in/forms/PreLogin" target="_blank">Passport Apply</a>
+    <a href="https://onlineservices.proteantech.in/paam/endUserRegisterContact.html" target="_blank">PAN Card Apply</a>
+  </div>
+
+  <div class="card">
+    <h2>Enquiry Form</h2>
+    <form>
+      <input type="text" placeholder="Enter Name" required>
+      <input type="password" placeholder="Enter Password" required>
+
+      <div class="inline">
+        <label><input type="radio" name="gender"> Male</label>
+        <label><input type="radio" name="gender"> Female</label>
+      </div>
+
+      <div class="inline">
+        <label><input type="checkbox"> Singing</label>
+        <label><input type="checkbox"> Dancing</label>
+        <label><input type="checkbox"> Reading</label>
+        <label><input type="checkbox"> Cooking</label>
+      </div>
+
+      <select>
+        <option>India</option>
+        <option>Australia</option>
+        <option>USA</option>
+        <option>Austria</option>
+        <option>Singapore</option>
+      </select>
+
+      <textarea rows="4" placeholder="Enter your message"></textarea>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 SS Computers | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
